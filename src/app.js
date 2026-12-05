@@ -1,3 +1,10 @@
+const SAMPLE_TICKETS = {
+  vpn: "Ever since connecting to the company GlobalProtect VPN this morning, I cannot access our internal SharePoint or JIRA. Normal websites like Google work fine, but internal DNS seems broken. Error: DNS_PROBE_FINISHED_NXDOMAIN.",
+  bsod: "My Dell XPS laptop keeps crashing with a Blue Screen of Death (BSOD) every 20 minutes. The Windows stop code says 'CRITICAL_PROCESS_DIED'. It happens mostly when opening heavy spreadsheets in Excel.",
+  lockout: "Hi IT team, I entered my password wrong three times because Caps Lock was on. Now Active Directory says 'Your account has been locked out. Please contact your system administrator.' I have an urgent client call in 15 minutes.",
+  printer: "The HP LaserJet on the 3rd floor marketing department is showing as 'Offline' on everyone's computer. The power light is solid green, but print jobs are stuck in the queue and won't clear."
+};
+
 const form = document.getElementById("ticket-form");
 const ticketInput = document.getElementById("ticket-description");
 const charCounter = document.getElementById("char-counter");

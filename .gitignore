@@ -1,20 +1,28 @@
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
 
+# Node.js dependencies
+node_modules/
+
+# Frontend build output
+dist/
+
+# Java / Maven build output
+target/
+
+# IDE files
+.idea/
+*.iml
+
+# Environment variables and secrets
 .env
-.env.local
 .env.*
 !.env.example
 
-__pycache__/
-*.py[cod]
-*$py.class
-.pytest_cache/
-.mypy_cache/
-.venv/
-venv/
-env/
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Generated project metadata
+metadata.json
